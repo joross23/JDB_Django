@@ -123,7 +123,7 @@
         <div class="container header-inner">
             <a class="brand" href="{% url 'teacher_list' %}"><span class="brand-mark" aria-hidden="true">J</span><span>{% block brand_name %}CAMPUS SYSTEMS{% endblock %}</span></a>
             <nav class="side-navigation" aria-label="Main navigation">
-                <p class="side-label">WORKSPACE</p>
+                <p class="side-label">WORKSPACETest</p>
                 <a class="side-link" href="/"><span class="side-link-number">00</span>Overview</a>
                 <a class="side-link" href="/students/list/"><span class="side-link-number">01</span>Students</a>
                 <a class="side-link {% if request.resolver_match.url_name == 'teacher_list' or request.resolver_match.url_name == 'teacher_create' or request.resolver_match.url_name == 'teacher_update' or request.resolver_match.url_name == 'teacher_delete' %}is-current{% endif %}" href="{% url 'teacher_list' %}"><span class="side-link-number">02</span>Teachers</a>
